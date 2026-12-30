@@ -117,6 +117,15 @@ These have not yet been confirmed on real hardware.
 
 </details>
 
+## Roadmap
+
+- [ ] Better taste-matching accuracy (improved recommendations via the shared database)
+- [ ] "Similar beatmap" suggestions, including beatmaps you don't own yet
+- [ ] Beatmap tag voting and aggregated tag display
+- [ ] Syncing settings and taste-judging data across devices
+- [ ] A more polished light theme
+- [ ] A paid plan covering some of the features above
+
 ## License notices
 
 - Bundles the icon font `MSym.ttf` (a subset of Material Symbols, Apache License 2.0).
