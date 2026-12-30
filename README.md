@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <b>日本語</b> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
   <b>osu!Collector のコレクションを、まとめて osu! に導入する。</b><br>
   足りない譜面の取得からコレクション作成までを一括で行う、Windows 向けの非公式ツールです。
 </p>
@@ -122,3 +126,9 @@ osu! は ppy Pty Ltd の商標です。本アプリは非公式で、ppy・各�
 ## バグ報告・不具合
 
 アプリ内の設定画面から送信できるログ（`o-ca.log`）を添えて、このリポジトリの [Issues](../../issues) でお知らせください。
+
+---
+
+<p align="center">
+  <a href="../../releases">Releases</a> · <a href="../../issues">Issues</a>
+</p>
